@@ -1,0 +1,1 @@
+This is a basic install of minimal ubuntu, this will need to be set on the vm-network to update/upgrade before creating a snapshot and changing it to the WAN network.
