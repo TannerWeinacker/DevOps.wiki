@@ -1,4 +1,4 @@
-Install SSH powershell
+# Install SSH powershell
 
 Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'
 # Install the OpenSSH Client
