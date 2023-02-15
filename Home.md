@@ -16,11 +16,13 @@
 [[ Installing SSH via Powershell ]]  
 
 # vCenter AD Integrations
-> Installing Adcs, generating a cert, enabling SSO on vCenter, joining a domain, and more will be included in this section.
+> Installing Adcs, generating a cert, enabling SSO on vCenter, joining a domain, and more will be included in this section.  
+
 [[vCenter AD Integrations]]  
 
 # PowerCLI & Linked Clones
-> Using Ansible and PowerCLI to create linked clones and snapshots. This sections will be covering how to do it all.
+> Using Ansible and PowerCLI to create linked clones and snapshots. This sections will be covering how to do it all.  
+
 [[PowerCLI & Linked Clones]]  
 
 # Utils.psm1
