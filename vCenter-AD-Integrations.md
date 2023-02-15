@@ -53,3 +53,4 @@ This is the same as creating a normal user, just remember what OU the user is st
 4. Change "Identity Source Type" to Active Directory over LDAP
 5. Enter the correct information for the user and your AD
 > Note: The Primary server URL will be ldap://dc1.tanner.local
+>> This can be found in the ADSI Edit tool under "Connect to"
