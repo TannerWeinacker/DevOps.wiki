@@ -38,6 +38,20 @@ Connect-VIServer -Server X.X.X.X
 Get-VM
 exit
 ```
-> If a connection is successful, you will ge this response  
+> If a connection is successful, you will get this response  
 ![image](https://user-images.githubusercontent.com/70591825/219445756-426ca74f-f41a-49f1-b270-ff9cf1cda040.png)  
 ![image](https://user-images.githubusercontent.com/70591825/219445795-b0efcebf-3468-4751-8a7d-7316b38fe6f7.png)  
+
+# Creating a linked clone
+```
+$vcenter="vcenter.tanner.local"
+Connect-VIServer -Server $vcenter
+$vm = Get-VM -Name X
+$snapshot = Get-Snapshot -VM $vm -Name "base"
+$linkedclone = "{0}.linked" -f $vm.name
+$linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+$newvm = New-VM -Name "X" -VM $linkedvm -VMHost $vmhost -Datastore $ds
+$newvm | New-Snapshot -Name "base"
+Get-VM
+$linkedvm | Remove-VM
+```
