@@ -55,3 +55,7 @@ $newvm | New-Snapshot -Name "base"
 Get-VM
 $linkedvm | Remove-VM
 ```
+
+#### Network Adapter
+`Get-NetworkAdapter`  
+`Set-NetworkAdapter -NetworkName X`
