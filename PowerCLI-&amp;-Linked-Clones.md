@@ -1,4 +1,4 @@
-#Ansible Dependences & Install
+# Ansible Dependences & Install
 ```
 sudo apt install sshpass python3-paramiko git
 sudo apt-add-repository ppa:ansible/ansible
