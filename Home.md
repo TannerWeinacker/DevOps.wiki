@@ -26,3 +26,6 @@
 [[PowerCLI & Linked Clones]]  
 
 # Utils.psm1
+[[ For, Try, Catch]]
+[[ Menu ]]
+[[ Utils.psm1 (Rough Copy) ]]
