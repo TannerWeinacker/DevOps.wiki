@@ -7,6 +7,7 @@ set to user with desired privileges — the user you become, NOT the user you lo
 
 become_method: su  
 
+## Command Line syntax:
 
--k = --ask-pass
--K = --ask-pass-become
+-k = --ask-pass  
+-K = --ask-pass-become  
