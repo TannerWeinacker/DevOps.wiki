@@ -1,4 +1,5 @@
-Command Syntax
+## Become
+
 Become: yes
 set to yes to activate privilege escalation
 
