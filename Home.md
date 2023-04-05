@@ -25,6 +25,12 @@
 
 [[PowerCLI & Linked Clones]]  
 
+# Ansible
+[[ Understanding ansible ]]  
+[[ Ansible with vyos ]]  
+[[ Ansible networking with Linux Distro (Rocky) ]]  
+[[ ]]
+
 # Utils.psm1
 [[ For Loop ]]  
 [[ Try, Catch]]  
