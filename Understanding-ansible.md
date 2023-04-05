@@ -1,4 +1,4 @@
-## Become
+## Become methods
 
 Become: yes
 set to yes to activate privilege escalation
