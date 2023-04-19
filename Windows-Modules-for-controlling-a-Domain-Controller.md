@@ -98,3 +98,16 @@ ansible-galaxy collection install community.windows
   register: domain_install
 ```
 [Source](https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_ou_module.html)
+## Configuring Ansible for SSH on Windows
+To configure Ansible to use SSH for Windows hosts, you must set two connection variables:  
+* set ansible_connection to ssh
+* set ansible_shell_type to cmd or powershell
+
+The ansible_shell_type variable should reflect the DefaultShell configured on the Windows host. Set ansible_shell_type to cmd for the default shell. Alternatively, set ansible_shell_type to powershell if you changed DefaultShell to PowerShell.  
+[Source](https://docs.ansible.com/ansible/latest/os_guide/windows_setup.html#windows-ssh-setup)
+## Other Helpful documentation
+[Reboot](https://docs.ansible.com/ansible/latest/collections/ansible/windows/win_reboot_module.html#ansible-collections-ansible-windows-win-reboot-module)  
+[Ansible Loop](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_loops.html)  
+[Managing DNS](https://docs.ansible.com/ansible/latest/collections/community/windows/win_dns_record_module.html)
+
+
