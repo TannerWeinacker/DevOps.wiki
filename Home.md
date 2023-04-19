@@ -23,13 +23,18 @@
 # PowerCLI & Linked Clones
 > Using Ansible and PowerCLI to create linked clones and snapshots. This sections will be covering how to do it all.  
 
-[[PowerCLI & Linked Clones]]  
+[[PowerCLI & Linked Clones]]    
+[[Invoke-VMScript]]  
 
 # Ansible
 [[ Understanding ansible ]]  
 [[ Ansible with vyos ]]  
 [[ Ansible networking with Linux Distro (Rocky) ]]  
-[[ Ansible Networking with Ubuntu ]]
+[[ Ansible Networking with Ubuntu ]]  
+
+  
+# Windows Ansible  
+[[Windows Modules for controlling a Domain Controller]]
 
 # Utils.psm1
 [[ For Loop ]]  
